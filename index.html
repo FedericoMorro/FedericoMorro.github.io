@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Federico Morro · Robot Learning</title>
+  <meta name="description" content="Federico Morro is a research fellow in robot learning at the VANDAL lab, Politecnico di Torino, working on imitation and reinforcement learning for long-horizon robotic manipulation.">
+  <meta property="og:title" content="Federico Morro · Robot Learning">
+  <meta property="og:description" content="Research fellow in robot learning at VANDAL, Politecnico di Torino. Imitation and reinforcement learning for long-horizon manipulation.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%236d3fc8'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' fill='%23fff' text-anchor='middle'%3EFM%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+
+  <header class="side">
+    <div class="side-inner">
+      <p class="eyebrow">Robot learning</p>
+      <h1>Federico <br>Morro</h1>
+      <p class="role">Research fellow at the VANDAL lab, Politecnico di Torino</p>
+
+      <nav aria-label="Sections">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#path">Education &amp; experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#teaching">Teaching &amp; honours</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <ul class="links">
+        <li><a href="mailto:federico.morro@polito.it">Email</a></li>
+        <li><a href="https://github.com/FedericoMorro">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/federico-morro">LinkedIn</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+
+    <section id="about">
+      <p class="lede">I work on learning methods that let robots solve long, multi-step manipulation tasks reliably, outside of simulation.</p>
+      <p>I am a research fellow at the Visual and Multimodal Applied Learning Lab (VANDAL) at Politecnico di Torino, where I study imitation and reinforcement learning for robotic manipulation. Before that I wrote my Master's thesis at the Technical University of Munich on cross-embodiment policy learning, and spent a semester at the University of Tokyo working on dual-arm manipulation.</p>
+      <p>I hold a Bachelor's and a Master's degree in Computer Engineering from Politecnico di Torino, both with 110/110 cum laude. My background mixes machine learning with control and embedded systems, and I like methods that end up running on a real robot.</p>
+
+      <ul class="affil" aria-label="Affiliations">
+        <li><a href="https://vandal.polito.it/" title="VANDAL lab"><img src="assets/logos/vandal.png" alt="VANDAL lab" width="44" height="44"></a></li>
+        <li><a href="https://www.polito.it/" title="Politecnico di Torino"><img src="assets/logos/polito.png" alt="Politecnico di Torino" width="44" height="44"></a></li>
+        <li><a href="https://www.tum.de/" title="Technical University of Munich"><img src="assets/logos/tum.png" alt="Technical University of Munich" width="44" height="44"></a></li>
+        <li><a href="https://www.u-tokyo.ac.jp/en/" title="University of Tokyo"><img src="assets/logos/utokyo.png" alt="University of Tokyo" width="44" height="44"></a></li>
+      </ul>
+    </section>
+
+    <section id="research">
+      <h2>Research</h2>
+
+      <h3 class="group">Interests</h3>
+      <ul class="interests">
+        <li><strong>Long-horizon manipulation.</strong> Task structure, sub-task decomposition, and representations that describe task progress.</li>
+        <li><strong>Demonstrations plus reinforcement learning.</strong> Using a handful of demonstrations, even sub-optimal or from another robot, to guide exploration.</li>
+        <li><strong>Sim-to-real transfer.</strong> Adapting policies trained in simulation to real robots with few real-world examples.</li>
+      </ul>
+
+      <h3 class="group">Current work</h3>
+      <article class="item">
+        <div class="item-head">
+          <h4>Few-shot imitation learning for mobile manipulation</h4>
+          <span class="when">2026 – present</span>
+        </div>
+        <p class="meta org"><a href="https://vandal.polito.it/" title="VANDAL lab"><img src="assets/logos/vandal.png" alt="" width="20" height="20"></a><span>VANDAL lab, Politecnico di Torino</span></p>
+        <p>Imitation learning from a limited number of demonstrations for navigation and manipulation in real-world environments, covering data collection, policy training and alignment between simulated and real setups. In collaboration with Aicam Robotics for real-world deployment.</p>
+      </article>
+      <article class="item">
+        <div class="item-head">
+          <h4>Exploration in reinforcement learning for long-horizon tasks</h4>
+          <span class="when">2026 – present</span>
+        </div>
+        <p class="meta org"><a href="https://vandal.polito.it/" title="VANDAL lab"><img src="assets/logos/vandal.png" alt="" width="20" height="20"></a><span>VANDAL lab, Politecnico di Torino</span></p>
+        <p>Reinforcement learning for tasks where dense rewards are hard to design and sparse rewards are rarely reached, focusing on sub-task decomposition and intrinsic exploration. Manuscript in preparation.</p>
+      </article>
+
+      <h3 class="group">Master's thesis</h3>
+      <article class="item thesis">
+        <div class="item-head">
+          <h4><a class="quiet" href="thesis.html">Cross-Embodiment Policy Learning for Robotic Manipulation</a></h4>
+          <span class="when">2025</span>
+        </div>
+        <p class="meta org"><a href="https://www.ce.cit.tum.de/air/home/" title="Chair of Robotics, Artificial Intelligence and Real-time Systems, TUM"><img src="assets/logos/tum.png" alt="" width="20" height="20"></a><span>Chair of Robotics, Artificial Intelligence and Real-time Systems, TU Munich, and Politecnico di Torino</span></p>
+        <p>A single vision-based policy that controls different robot arms and grippers. Reinforcement learning agents guided by demonstrations generate a multi-embodiment dataset, which is then used to finetune a pretrained generalist policy with contrastive objectives.</p>
+        <p class="actions">
+          <a class="btn solid" href="thesis.html">Project page</a>
+          <a class="btn" href="https://webthesis.biblio.polito.it/38674/">Full text</a>
+          <a class="btn" href="assets/thesis-summary.pdf">Summary (PDF)</a>
+          <a class="btn" href="assets/thesis-slides.pdf">Slides (PDF)</a>
+        </p>
+      </article>
+
+      <h3 class="group">Earlier</h3>
+      <article class="item">
+        <div class="item-head">
+          <h4>Dual-arm manipulation by imitation learning using human gaze</h4>
+          <span class="when">2024 – 2025</span>
+        </div>
+        <p class="meta org"><a href="https://www.isi.imi.i.u-tokyo.ac.jp/" title="Intelligent Systems and Informatics Laboratory"><img src="assets/logos/utokyo.png" alt="" width="20" height="20"></a><span>Intelligent Systems and Informatics Laboratory, University of Tokyo</span></p>
+        <p>Assisted a PhD candidate's research by integrating point-cloud inputs into a transformer-based behavioural cloning pipeline for pick-and-place tasks, tested on a real dual-arm robot.</p>
+      </article>
+    </section>
+
+    <section id="path">
+      <h2>Education &amp; experience</h2>
+      <ol class="timeline">
+        <li>
+          <span class="when">Apr 2026 – present</span>
+          <a class="logo" href="https://vandal.polito.it/" title="VANDAL lab"><img src="assets/logos/vandal.png" alt="VANDAL lab" width="44" height="44"></a>
+          <div class="body">
+            <h4>Research fellow</h4>
+            <p class="meta">VANDAL lab, Politecnico di Torino · Turin, Italy</p>
+            <p>Few-shot imitation learning and reinforcement learning for long-horizon robotic tasks.</p>
+          </div>
+        </li>
+        <li>
+          <span class="when">May – Nov 2025</span>
+          <a class="logo" href="https://www.tum.de/" title="Technical University of Munich"><img src="assets/logos/tum.png" alt="Technical University of Munich" width="44" height="44"></a>
+          <div class="body">
+            <h4>Master's thesis student</h4>
+            <p class="meta">Chair of Robotics, Artificial Intelligence and Real-time Systems, TU Munich · Munich, Germany</p>
+            <p>Cross-embodiment policy learning for robotic manipulation.</p>
+          </div>
+        </li>
+        <li>
+          <span class="when">Sep 2023 – Dec 2025</span>
+          <a class="logo" href="https://www.polito.it/" title="Politecnico di Torino"><img src="assets/logos/polito.png" alt="Politecnico di Torino" width="44" height="44"></a>
+          <div class="body">
+            <h4>MSc in Computer Engineering</h4>
+            <p class="meta">Politecnico di Torino · Automation and Cyber-Physical Systems path</p>
+            <p>110/110 cum laude, GPA 29.79/30 (top 1%). Control systems, optimization, estimation and filtering, system identification, AI.</p>
+          </div>
+        </li>
+        <li>
+          <span class="when">Oct 2024 – Mar 2025</span>
+          <a class="logo" href="https://www.u-tokyo.ac.jp/en/" title="University of Tokyo"><img src="assets/logos/utokyo.png" alt="University of Tokyo" width="44" height="44"></a>
+          <div class="body">
+            <h4>Exchange research student</h4>
+            <p class="meta">Graduate School of Information Science and Technology, University of Tokyo · Tokyo, Japan</p>
+            <p>Courses in deep learning, optimization and parallel programming, and assistant student researcher at the Intelligent Systems and Informatics Laboratory.</p>
+          </div>
+        </li>
+        <li>
+          <span class="when">Oct 2023 – Oct 2024</span>
+          <a class="logo" href="https://icarus.polito.it/" title="ICARUS PoliTO"><img src="assets/logos/icarus.png" alt="ICARUS PoliTO" width="44" height="44"></a>
+          <div class="body">
+            <h4>Software and control engineer</h4>
+            <p class="meta">ICARUS PoliTO student team · Turin, Italy</p>
+            <p>Nonlinear MPC for the aerobrakes of a model rocket and a Kalman filter for inertial estimation, prototyped in MATLAB and deployed in C on a microcontroller.</p>
+          </div>
+        </li>
+        <li>
+          <span class="when">Oct 2022 – Oct 2023</span>
+          <a class="logo" href="https://www.policumbent.it/" title="Policumbent"><img src="assets/logos/policumbent.png" alt="Policumbent" width="44" height="44"></a>
+          <div class="body">
+            <h4>Software and control engineer</h4>
+            <p class="meta">Policumbent student team · Turin, Italy and Nevada, USA</p>
+            <p>Firmware for an electrically shifting gearbox on record-breaking human-powered bicycles. Part of the team that won the 2023 World Human Powered Speed Challenge.</p>
+          </div>
+        </li>
+        <li>
+          <span class="when">Sep 2020 – Jul 2023</span>
+          <a class="logo" href="https://www.polito.it/" title="Politecnico di Torino"><img src="assets/logos/polito.png" alt="Politecnico di Torino" width="44" height="44"></a>
+          <div class="body">
+            <h4>BSc in Computer Engineering</h4>
+            <p class="meta">Politecnico di Torino</p>
+            <p>110/110 cum laude, GPA 29.63/30 (top 1%).</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="cards">
+        <article class="card">
+          <h4>Rocket apogee control</h4>
+          <p class="meta org"><a href="https://icarus.polito.it/" title="ICARUS PoliTO"><img src="assets/logos/icarus.png" alt="" width="20" height="20"></a><span>ICARUS PoliTO · EuRoC competition</span></p>
+          <p>Nonlinear model predictive control that adjusts aerobrake drag in flight to hit a target apogee, with a Kalman filter estimating position and orientation in real time on embedded hardware.</p>
+          <p class="tags"><span>NMPC</span><span>Kalman filter</span><span>C</span><span>MATLAB</span></p>
+        </article>
+        <article class="card">
+          <h4>Electronic gearbox for a speed bike</h4>
+          <p class="meta org"><a href="https://www.policumbent.it/" title="Policumbent"><img src="assets/logos/policumbent.png" alt="" width="20" height="20"></a><span>Policumbent</span></p>
+          <p>Multi-task C++ firmware on an ESP32 driving a translating sprocket set with a stepper motor and encoder feedback, plus a web server for configuration. Also maintained the Python bike software handling ANT+ sensors and the rider's camera display.</p>
+          <p class="tags"><span>C++</span><span>ESP32</span><span>Python</span><span>Raspberry Pi</span></p>
+        </article>
+        <article class="card">
+          <h4>Emergency backup tool in Rust</h4>
+          <p class="meta org"><a href="https://www.polito.it/" title="Politecnico di Torino"><img src="assets/logos/polito.png" alt="" width="20" height="20"></a><span>System programming course, PoliTO</span></p>
+          <p>Cross-platform background service triggered by a mouse pattern along the screen edges, with a Tauri GUI, voice feedback, and a multi-threaded copy engine with file filtering.</p>
+          <p class="tags"><span>Rust</span><span>Tauri</span><span>Linux / Windows / macOS</span></p>
+        </article>
+        <article class="card">
+          <h4>Vibration prediction with sequence models</h4>
+          <p class="meta org"><a href="https://www.u-tokyo.ac.jp/en/" title="University of Tokyo"><img src="assets/logos/utokyo.png" alt="" width="20" height="20"></a><span>Komatsu Group, University of Tokyo</span></p>
+          <p>Benchmarked LSTMs, Transformer encoders and feedback LSTMs against linear ARX baselines for simulating machinery vibration. Feedback LSTMs gave the best balance of accuracy and complexity.</p>
+          <p class="tags"><span>PyTorch</span><span>Time series</span></p>
+        </article>
+        <article class="card">
+          <h4>CUDA kernels for neural network training</h4>
+          <p class="meta org"><a href="https://www.u-tokyo.ac.jp/en/" title="University of Tokyo"><img src="assets/logos/utokyo.png" alt="" width="20" height="20"></a><span>GPU programming course, University of Tokyo</span></p>
+          <p>Hand-written matrix multiplication kernels for an MNIST classifier, optimized with vectorization, instruction-level parallelism and tiling for cache locality.</p>
+          <p class="tags"><span>CUDA</span><span>C++</span></p>
+        </article>
+        <article class="card">
+          <h4>Control of multi-agent LTI systems</h4>
+          <p class="meta org"><a href="https://www.polito.it/" title="Politecnico di Torino"><img src="assets/logos/polito.png" alt="" width="20" height="20"></a><span>Cyber-physical systems course, PoliTO</span></p>
+          <p>Compared network topologies and local versus distributed observers for consensus and tracking, including their resilience to measurement noise.</p>
+          <p class="tags"><span>Control</span><span>MATLAB</span></p>
+        </article>
+      </div>
+    </section>
+
+    <section id="teaching">
+      <h2>Teaching &amp; honours</h2>
+      <div class="two-col">
+        <div>
+          <h3 class="group">Teaching</h3>
+          <ul class="plain">
+            <li>
+              <a href="https://www.polito.it/" title="Politecnico di Torino"><img src="assets/logos/polito.png" alt="Politecnico di Torino" width="36" height="36"></a>
+              <div><strong>Algorithms and Data Structures</strong><br><span class="meta">Adjunct lecturer for the laboratories, Politecnico di Torino · Sep 2026 – present</span></div>
+            </li>
+            <li>
+              <a href="https://www.polito.it/" title="Politecnico di Torino"><img src="assets/logos/polito.png" alt="Politecnico di Torino" width="36" height="36"></a>
+              <div><strong>Computer Science, Introduction to Databases</strong><br><span class="meta">Laboratory assistant, Politecnico di Torino · 2022 – 2023</span></div>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="group">Honours programmes</h3>
+          <ul class="plain">
+            <li>
+              <a href="https://www.asp-poli.it/" title="Alta Scuola Politecnica"><img src="assets/logos/asp.png" alt="Alta Scuola Politecnica" width="36" height="36"></a>
+              <div><strong><a class="quiet" href="https://www.asp-poli.it/">Alta Scuola Politecnica</a></strong><br><span class="meta">Joint honours programme of Politecnico di Milano and Politecnico di Torino · 2023 – 2026. Worked on MetaVENT with DENSO, reducing noise in HVAC systems using metamaterials.</span></div>
+            </li>
+            <li>
+              <a href="https://www.polito.it/" title="Politecnico di Torino"><img src="assets/logos/polito.png" alt="Politecnico di Torino" width="36" height="36"></a>
+              <div><strong>Intraprendenti</strong><br><span class="meta">Honours programme for Bachelor students, Politecnico di Torino · 2020 – 2023</span></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <dl class="contact">
+        <div><dt>Email</dt><dd><a href="mailto:federico.morro@polito.it">federico.morro@polito.it</a></dd></div>
+        <div><dt>GitHub</dt><dd><a href="https://github.com/FedericoMorro">FedericoMorro</a></dd></div>
+        <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/federico-morro">federico-morro</a></dd></div>
+      </dl>
+    </section>
+
+    <footer>
+      <p>© <span id="year">2026</span> Federico Morro · Turin, Italy</p>
+    </footer>
+  </main>
+</div>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  // Highlight the nav entry of the section currently in view.
+  const navLinks = [...document.querySelectorAll('nav a')];
+  const byId = Object.fromEntries(navLinks.map(a => [a.getAttribute('href').slice(1), a]));
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          navLinks.forEach(a => a.classList.remove('active'));
+          byId[e.target.id]?.classList.add('active');
+        }
+      });
+    }, { rootMargin: '-25% 0px -65% 0px' });
+    document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+  }
+</script>
+</body>
+</html>
